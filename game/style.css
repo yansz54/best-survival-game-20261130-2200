@@ -1,0 +1,17 @@
+/* ASHFALL VALE — page chrome. The game is a full-window canvas; nothing else on
+   the page loads anything, so the entry works offline from its own files. */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #0a0e0a;
+}
+#game {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  cursor: crosshair;
+  image-rendering: auto;
+}
